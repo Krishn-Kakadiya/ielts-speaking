@@ -1,0 +1,7 @@
+{
+  "name": "ielts-speaking",
+  "version": "1.0.0",
+  "private": true,
+  "description": "IELTS Speaking practice with an AI examiner",
+  "dependencies": { "@anthropic-ai/sdk": "^1.24.0" }
+}
